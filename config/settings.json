@@ -1,0 +1,17 @@
+{
+  "business": "Abram Engineering",
+  "timezone": "Australia/Sydney",
+  "mailbox": "AEnewjob@gmail.com",
+  "dean": { "email": "dean@abramengineering.com.au" },
+  "drive": {
+    "jobsFolderName": "Jobs",
+    "subfolders": ["01 Request", "02 Site", "03 Drawings", "04 Part B", "05 Issued", "06 Confirmation"],
+    "customerToConfirmName": "Customer to confirm"
+  },
+  "gmailLabels": { "processed": "AE/Processed", "needsReview": "AE/Needs review", "confirmation": "AE/Confirmation" },
+  "homeBase": { "name": "Glenhaven, NSW", "lat": -33.7036, "lng": 151.0083 },
+  "sameDayRadiusKm": 60,
+  "extraction": { "reviewBelowConfidence": 0.85 },
+  "variationSummary": { "includeAppChanges": false },
+  "sendToCustomer": { "attachPhotos": false, "partBFormatDefault": "docx" }
+}

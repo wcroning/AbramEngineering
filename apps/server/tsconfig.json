@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "outDir": "dist", "noEmit": false, "emitDeclarationOnly": true, "types": ["node"] },
+  "include": ["src", "drizzle.config.ts"],
+  "references": [{ "path": "../../packages/rules" }]
+}
